@@ -1,0 +1,295 @@
+{
+  "hillstrom": {
+    "train": 29885,
+    "test": 12808,
+    "test_visit_rate_email": 0.15134039900249377,
+    "test_visit_rate_control": 0.10622653316645807,
+    "methods": [
+      {
+        "method": "random",
+        "qini": -0.0428,
+        "top10": {
+          "value": 10.4,
+          "low": -25.8,
+          "high": 46.5
+        },
+        "top20": {
+          "value": 26.0,
+          "low": -1.1,
+          "high": 50.9
+        },
+        "top30": {
+          "value": 31.5,
+          "low": 8.6,
+          "high": 51.4
+        },
+        "top50": {
+          "value": 47.4,
+          "low": 29.6,
+          "high": 63.6
+        }
+      },
+      {
+        "method": "churn risk (low visit chance without email)",
+        "qini": -0.0358,
+        "top10": {
+          "value": 48.5,
+          "low": 25.4,
+          "high": 75.6
+        },
+        "top20": {
+          "value": 41.3,
+          "low": 21.1,
+          "high": 60.3
+        },
+        "top30": {
+          "value": 44.5,
+          "low": 29.0,
+          "high": 61.7
+        },
+        "top50": {
+          "value": 38.7,
+          "low": 23.3,
+          "high": 52.4
+        }
+      },
+      {
+        "method": "response (high visit chance with email)",
+        "qini": 0.1275,
+        "top10": {
+          "value": 71.1,
+          "low": 23.9,
+          "high": 117.0
+        },
+        "top20": {
+          "value": 83.5,
+          "low": 52.0,
+          "high": 110.6
+        },
+        "top30": {
+          "value": 81.1,
+          "low": 54.9,
+          "high": 104.8
+        },
+        "top50": {
+          "value": 61.5,
+          "low": 43.9,
+          "high": 78.8
+        }
+      },
+      {
+        "method": "uplift: S-learner",
+        "qini": 0.1626,
+        "top10": {
+          "value": 61.1,
+          "low": 24.3,
+          "high": 100.3
+        },
+        "top20": {
+          "value": 63.3,
+          "low": 35.7,
+          "high": 90.6
+        },
+        "top30": {
+          "value": 77.5,
+          "low": 55.0,
+          "high": 98.3
+        },
+        "top50": {
+          "value": 70.3,
+          "low": 53.4,
+          "high": 86.5
+        }
+      },
+      {
+        "method": "uplift: T-learner",
+        "qini": 0.1306,
+        "top10": {
+          "value": 91.4,
+          "low": 51.0,
+          "high": 127.5
+        },
+        "top20": {
+          "value": 64.9,
+          "low": 37.6,
+          "high": 90.2
+        },
+        "top30": {
+          "value": 63.1,
+          "low": 40.8,
+          "high": 84.7
+        },
+        "top50": {
+          "value": 67.9,
+          "low": 51.4,
+          "high": 83.3
+        }
+      },
+      {
+        "method": "uplift: class transformation",
+        "qini": 0.1014,
+        "top10": {
+          "value": 53.9,
+          "low": 12.7,
+          "high": 98.9
+        },
+        "top20": {
+          "value": 68.0,
+          "low": 37.2,
+          "high": 96.3
+        },
+        "top30": {
+          "value": 61.3,
+          "low": 38.0,
+          "high": 85.1
+        },
+        "top50": {
+          "value": 64.3,
+          "low": 46.7,
+          "high": 79.9
+        }
+      }
+    ],
+    "validation_qini": {
+      "uplift: S-learner": 0.1915,
+      "uplift: T-learner": 0.1539,
+      "uplift: class transformation": 0.0976
+    },
+    "everyone": 45.1,
+    "best_uplift": "uplift: S-learner",
+    "best_minus_risk": {
+      "top10": {
+        "value": 12.6,
+        "low": -30.2,
+        "high": 54.9
+      },
+      "top20": {
+        "value": 22.0,
+        "low": -5.5,
+        "high": 51.9
+      },
+      "top30": {
+        "value": 32.9,
+        "low": 10.1,
+        "high": 54.7
+      },
+      "top50": {
+        "value": 31.6,
+        "low": 16.6,
+        "high": 47.2
+      }
+    }
+  },
+  "simulation": {
+    "customers": 40000,
+    "contact_share": 0.2,
+    "kinds": {
+      "persuadable": 7454,
+      "sure thing": 23402,
+      "lost cause": 5008,
+      "sleeping dog": 4136
+    },
+    "methods": [
+      {
+        "method": "random",
+        "contacted": 8000,
+        "retained_gain": 191.32289155788155,
+        "harmed": 822,
+        "wasted": 5638
+      },
+      {
+        "method": "churn risk (low visit chance without email)",
+        "contacted": 8000,
+        "retained_gain": 439.4667311489261,
+        "harmed": 962,
+        "wasted": 4371
+      },
+      {
+        "method": "response (high visit chance with email)",
+        "contacted": 8000,
+        "retained_gain": 59.485972540503326,
+        "harmed": 108,
+        "wasted": 7439
+      },
+      {
+        "method": "uplift: S-learner",
+        "contacted": 8000,
+        "retained_gain": 588.3820033241809,
+        "harmed": 486,
+        "wasted": 4290
+      },
+      {
+        "method": "uplift: T-learner",
+        "contacted": 8000,
+        "retained_gain": 538.5197394376507,
+        "harmed": 551,
+        "wasted": 4441
+      },
+      {
+        "method": "uplift: class transformation",
+        "contacted": 8000,
+        "retained_gain": 436.3423937319791,
+        "harmed": 495,
+        "wasted": 4973
+      }
+    ],
+    "oracle": {
+      "contacted": 8000,
+      "retained_gain": 1532.98229366049,
+      "harmed": 0,
+      "wasted": 546
+    }
+  },
+  "guardrail": {
+    "bad_drafts": 30,
+    "caught": 30,
+    "missed": [],
+    "good_drafts": 12,
+    "wrongly_blocked": []
+  },
+  "agent": {
+    "template drafter": {
+      "emailed": 7120,
+      "holdout": 879,
+      "expected_spend": 399.95,
+      "drafts_failed_guard": 0,
+      "replaced_by_template": 0,
+      "violations_in_sent_emails": 0,
+      "emailed_without_consent": 0,
+      "offers": {
+        "NEWIN": 7120,
+        "FREESHIP": 0,
+        "SAVE10": 0
+      },
+      "trace": [
+        "score: 12808 customers, mean uplift +0.0420",
+        "select: 7120 to email, 879 held out, 9503 worth emailing, expected spend $399.95",
+        "draft: 7120 messages",
+        "guard: 0 drafts failed, 0 replaced by the template",
+        "export: 7999 rows"
+      ]
+    },
+    "faulty drafter (25% flawed)": {
+      "emailed": 7120,
+      "holdout": 879,
+      "expected_spend": 399.95,
+      "drafts_failed_guard": 1277,
+      "replaced_by_template": 1277,
+      "violations_in_sent_emails": 0,
+      "emailed_without_consent": 0,
+      "offers": {
+        "NEWIN": 7120,
+        "FREESHIP": 0,
+        "SAVE10": 0
+      },
+      "trace": [
+        "score: 12808 customers, mean uplift +0.0420",
+        "select: 7120 to email, 879 held out, 9503 worth emailing, expected spend $399.95",
+        "draft: 7120 messages",
+        "guard: 1277 drafts failed, 1277 replaced by the template",
+        "export: 7999 rows"
+      ]
+    }
+  },
+  "value_per_visit": 7.23
+}
