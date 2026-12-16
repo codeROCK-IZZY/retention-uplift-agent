@@ -26,6 +26,7 @@ addopts = "-q"
 
 [tool.ruff]
 line-length = 190
+extend-exclude = ["*.md"]  # README examples are laid out for reading
 target-version = "py312"
 src = ["src", "tests"]
 
